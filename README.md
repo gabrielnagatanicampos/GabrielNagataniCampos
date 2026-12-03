@@ -14,27 +14,14 @@ Boa parte do código foi construída com apoio de IA generativa; eu defino requi
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
 
-## Agora
+## Projetos no ar
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**Construindo**
-- MARFIM, assistente virtual para clínicas odontológicas, em pré-lançamento (co-fundador, construí o sistema)
-- Data Warehouse de Vendas em SQL Server (projeto de estudo, seguindo o curso Data with Baraa; camadas Bronze e Silver)
-- Invest System, evoluindo a cada sprint
+<a href="https://invest.usemarfim.tech:5000/"><img src="https://img.shields.io/badge/Invest_System-abrir_o_app-0A0F1E?style=for-the-badge&logo=streamlit&logoColor=D4A64A&labelColor=B3122E" alt="Invest System: abrir o app" /></a>
+<a href="https://www.usemarfim.tech/"><img src="https://img.shields.io/badge/MARFIM-ver_o_site-0A0F1E?style=for-the-badge&logo=googlechrome&logoColor=D4A64A&labelColor=B3122E" alt="MARFIM: ver o site" /></a>
 
-</td>
-<td width="50%" valign="top">
-
-**Buscando**
-- Estágio em tecnologia (dados, desenvolvimento, requisitos, gestão ágil e outras áreas), com início imediato
-- Time em que eu possa aprender e praticar no dia a dia
-
-</td>
-</tr>
-</table>
+</div>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
 
@@ -115,27 +102,27 @@ Também: [gameboxd](https://github.com/gabrielnagatanicampos/gameboxd), diário 
 <div align="center">
 
 **Dados**<br/>
-<img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=3B82F6" alt="SQL" />
-<img src="https://img.shields.io/badge/T--SQL-0B1220?style=for-the-badge&logo=microsoftsqlserver&logoColor=3B82F6" alt="T-SQL" />
-<img src="https://img.shields.io/badge/SQL_Server-0B1220?style=for-the-badge&logo=microsoftsqlserver&logoColor=3B82F6" alt="SQL Server" />
-<img src="https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=3B82F6" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=3B82F6" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Excel-0B1220?style=for-the-badge&logo=microsoftexcel&logoColor=3B82F6" alt="Excel" />
-<img src="https://img.shields.io/badge/Pandas-0B1220?style=for-the-badge&logo=pandas&logoColor=3B82F6" alt="Pandas" />
+<img src="https://img.shields.io/badge/SQL-0A0F1E?style=for-the-badge&logo=postgresql&logoColor=D4A64A" alt="SQL" />
+<img src="https://img.shields.io/badge/T--SQL-0A0F1E?style=for-the-badge&logo=microsoftsqlserver&logoColor=D4A64A" alt="T-SQL" />
+<img src="https://img.shields.io/badge/SQL_Server-0A0F1E?style=for-the-badge&logo=microsoftsqlserver&logoColor=D4A64A" alt="SQL Server" />
+<img src="https://img.shields.io/badge/MySQL-0A0F1E?style=for-the-badge&logo=mysql&logoColor=D4A64A" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-0A0F1E?style=for-the-badge&logo=postgresql&logoColor=D4A64A" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Excel-0A0F1E?style=for-the-badge&logo=microsoftexcel&logoColor=D4A64A" alt="Excel" />
+<img src="https://img.shields.io/badge/Pandas-0A0F1E?style=for-the-badge&logo=pandas&logoColor=D4A64A" alt="Pandas" />
 
 **Requisitos e Gestão**<br/>
-<img src="https://img.shields.io/badge/Scrum-0B1220?style=for-the-badge&logo=scrumalliance&logoColor=3B82F6" alt="Scrum" />
-<img src="https://img.shields.io/badge/Kanban-0B1220?style=for-the-badge&logo=trello&logoColor=3B82F6" alt="Kanban" />
-<img src="https://img.shields.io/badge/Requisitos_funcionais_e_não_funcionais-0B1220?style=for-the-badge&logoColor=3B82F6" alt="Requisitos funcionais e não funcionais" />
-<img src="https://img.shields.io/badge/Documentação-0B1220?style=for-the-badge&logoColor=3B82F6" alt="Documentação" />
-<img src="https://img.shields.io/badge/Notion-0B1220?style=for-the-badge&logo=notion&logoColor=3B82F6" alt="Notion" />
+<img src="https://img.shields.io/badge/Scrum-0A0F1E?style=for-the-badge&logo=scrumalliance&logoColor=D4A64A" alt="Scrum" />
+<img src="https://img.shields.io/badge/Kanban-0A0F1E?style=for-the-badge&logo=trello&logoColor=D4A64A" alt="Kanban" />
+<img src="https://img.shields.io/badge/Requisitos_funcionais_e_não_funcionais-0A0F1E?style=for-the-badge&logoColor=D4A64A" alt="Requisitos funcionais e não funcionais" />
+<img src="https://img.shields.io/badge/Documentação-0A0F1E?style=for-the-badge&logoColor=D4A64A" alt="Documentação" />
+<img src="https://img.shields.io/badge/Notion-0A0F1E?style=for-the-badge&logo=notion&logoColor=D4A64A" alt="Notion" />
 
 **Backend**<br/>
-<img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3B82F6" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=3B82F6" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Streamlit-0B1220?style=for-the-badge&logo=streamlit&logoColor=3B82F6" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=3B82F6" alt="Docker" />
-<img src="https://img.shields.io/badge/n8n-0B1220?style=for-the-badge&logo=n8n&logoColor=3B82F6" alt="n8n" />
+<img src="https://img.shields.io/badge/Python-0A0F1E?style=for-the-badge&logo=python&logoColor=D4A64A" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0A0F1E?style=for-the-badge&logo=fastapi&logoColor=D4A64A" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Streamlit-0A0F1E?style=for-the-badge&logo=streamlit&logoColor=D4A64A" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Docker-0A0F1E?style=for-the-badge&logo=docker&logoColor=D4A64A" alt="Docker" />
+<img src="https://img.shields.io/badge/n8n-0A0F1E?style=for-the-badge&logo=n8n&logoColor=D4A64A" alt="n8n" />
 
 </div>
 
@@ -158,8 +145,10 @@ Também: [gameboxd](https://github.com/gabrielnagatanicampos/gameboxd), diário 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gabriel-nagatani"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" /></a>
-<a href="mailto:gabriel.nagatani14@icloud.com"><img src="https://img.shields.io/badge/E--mail-0B1220?style=for-the-badge&logo=icloud&logoColor=3B82F6" alt="E-mail" /></a>
-<a href="https://gabrielnagatanicampos.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B1220?style=for-the-badge&logo=githubpages&logoColor=3B82F6" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/gabriel-nagatani"><img src="https://img.shields.io/badge/LinkedIn-0A0F1E?style=for-the-badge&logo=linkedin&logoColor=D4A64A" alt="LinkedIn" /></a>
+<a href="mailto:gabriel.nagatani14@icloud.com"><img src="https://img.shields.io/badge/E--mail-0A0F1E?style=for-the-badge&logo=icloud&logoColor=D4A64A" alt="E-mail" /></a>
+<a href="https://gabrielnagatanicampos.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0A0F1E?style=for-the-badge&logo=githubpages&logoColor=D4A64A" alt="Portfólio" /></a>
 
 </div>
+
+<div align="center"><br/><img src="assets/oni.svg" alt="" width="44" /></div>
